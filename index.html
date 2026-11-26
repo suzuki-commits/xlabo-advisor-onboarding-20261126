@@ -1,0 +1,1529 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>
+      株式会社X-LABO様 生成AI活用顧問 ご導入後の進め方｜株式会社コミクス
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --ink: #221714;
+        --text: #2f2a28;
+        --blue: #0068b6;
+        --blue-deep: #004e8a;
+        --blue-wash: #eef5fb;
+        --verm: #fb4113;
+        --verm-deep: #c9300a;
+        --verm-wash: #fff2ec;
+        --paper: #ffffff;
+        --band: #f5f6f7;
+        --line: #d1d3d7;
+        --note: #4b4643;
+        --display:
+          "Zen Kaku Gothic New", "Noto Sans JP", "Hiragino Sans", "Yu Gothic",
+          sans-serif;
+        --body:
+          "Noto Sans JP", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+        --num: "Barlow Condensed", "Zen Kaku Gothic New", sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--text);
+        font-family: var(--body);
+        font-size: 17px;
+        line-height: 1.85;
+        overflow-x: hidden;
+      }
+      p {
+        margin: 0 0 1em;
+      }
+      a {
+        color: var(--blue-deep);
+        text-underline-offset: 3px;
+        overflow-wrap: anywhere;
+      }
+      a:focus-visible {
+        outline: 3px solid var(--verm);
+        outline-offset: 3px;
+      }
+      strong,
+      b {
+        color: var(--ink);
+        font-weight: 700;
+      }
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: var(--display);
+        color: var(--ink);
+        line-height: 1.4;
+        margin: 0;
+      }
+      ul,
+      ol {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      .wrap {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+      .num {
+        font-family: var(--num);
+        font-weight: 600;
+        letter-spacing: 0.01em;
+      }
+
+      /* ---------- 冒頭 ---------- */
+      .top {
+        border-top: 8px solid var(--blue);
+        padding: 44px 0 0;
+      }
+      .to {
+        display: inline-block;
+        font-weight: 700;
+        color: var(--ink);
+        border-bottom: 2px dashed var(--ink);
+        padding-bottom: 4px;
+        margin-bottom: 22px;
+      }
+      h1 {
+        font-size: clamp(34px, 6vw, 60px);
+        font-weight: 900;
+        letter-spacing: 0.01em;
+        line-height: 1.25;
+      }
+      h1 small {
+        display: block;
+        font-size: clamp(19px, 2.4vw, 24px);
+        font-weight: 700;
+        color: var(--blue-deep);
+        margin-bottom: 8px;
+      }
+      .lede {
+        max-width: 44em;
+        margin: 22px 0 0;
+        font-size: 18px;
+      }
+
+      /* ---------- 工程表（12か月） ---------- */
+      .chart {
+        margin-top: 40px;
+        padding: 28px 0 36px;
+        background: var(--band);
+        border-top: 2px solid var(--ink);
+        border-bottom: 2px dashed var(--ink);
+      }
+      .chart-cap {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 24px;
+        align-items: baseline;
+        justify-content: space-between;
+        margin-bottom: 18px;
+      }
+      .chart-cap h2 {
+        font-size: 24px;
+      }
+      .legend {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px 20px;
+        font-size: 15px;
+        color: var(--ink);
+      }
+      .legend span {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+      }
+      .legend i {
+        display: inline-block;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--blue);
+      }
+      .legend i.rv {
+        width: 14px;
+        height: 14px;
+        border-radius: 3px;
+        background: var(--verm);
+      }
+      .g {
+        display: grid;
+        grid-template-columns: 1.5fr repeat(12, 1fr);
+        column-gap: 3px;
+      }
+      .g-head span {
+        text-align: center;
+        font-family: var(--num);
+        font-weight: 600;
+        font-size: 22px;
+        color: var(--ink);
+        line-height: 1.2;
+      }
+      .g-head .pre {
+        font-family: var(--display);
+        font-size: 15px;
+        align-self: end;
+        padding-bottom: 3px;
+      }
+      .g-ticks {
+        margin: 4px 0 14px;
+      }
+      .g-ticks span {
+        display: flex;
+        justify-content: center;
+        gap: 5px;
+        padding: 7px 0;
+        background: var(--paper);
+        border-bottom: 2px solid var(--ink);
+      }
+      .g-ticks i {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--blue);
+      }
+      .g-phase {
+        row-gap: 5px;
+        margin-top: 14px;
+      }
+      .g-label {
+        margin: 0;
+        line-height: 1.5;
+        font-size: 17px;
+        color: var(--ink);
+      }
+      .g-label b {
+        font-family: var(--display);
+        font-weight: 900;
+        margin-right: 8px;
+      }
+      .g-bar {
+        height: 22px;
+        border-radius: 3px;
+      }
+      .p0 .g-bar {
+        background: var(--paper);
+        border: 2px solid var(--ink);
+      }
+      .p1 .g-bar {
+        background: var(--blue);
+      }
+      .p2 .g-bar {
+        background: var(--blue-deep);
+      }
+      .p3 .g-bar {
+        background: var(--ink);
+      }
+      .g-review {
+        margin-top: 16px;
+      }
+      .g-review span {
+        justify-self: end;
+        white-space: nowrap;
+        background: var(--verm);
+        color: #fff;
+        font-weight: 700;
+        font-size: 15px;
+        line-height: 1;
+        padding: 7px 10px;
+        border-radius: 3px;
+      }
+      .chart-note {
+        margin: 20px 0 0;
+        font-size: 15px;
+        color: var(--note);
+      }
+
+      /* ---------- 目次 ---------- */
+      .toc {
+        padding: 22px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .toc ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 22px;
+        font-size: 16px;
+      }
+      .toc a {
+        font-weight: 700;
+        text-decoration: none;
+      }
+      .toc a:hover {
+        text-decoration: underline;
+      }
+
+      /* ---------- 章 ---------- */
+      .sec {
+        padding: 64px 0 8px;
+      }
+      .when {
+        display: inline-block;
+        font-family: var(--display);
+        font-weight: 900;
+        font-size: 16px;
+        color: #fff;
+        background: var(--ink);
+        padding: 3px 12px;
+        border-radius: 3px;
+        margin-bottom: 12px;
+      }
+      .when.b1 {
+        background: var(--blue);
+      }
+      .when.b2 {
+        background: var(--blue-deep);
+      }
+      .when.b0 {
+        background: var(--paper);
+        color: var(--ink);
+        border: 2px solid var(--ink);
+      }
+      .sec h2 {
+        font-size: clamp(26px, 3.6vw, 36px);
+        font-weight: 900;
+      }
+      .intro {
+        max-width: 44em;
+        margin: 14px 0 28px;
+      }
+      h3.sub {
+        font-size: 22px;
+        margin: 40px 0 14px;
+        padding-left: 12px;
+        border-left: 6px solid var(--blue);
+      }
+
+      /* 手順 */
+      .steps li {
+        display: grid;
+        grid-template-columns: 56px 1fr auto;
+        gap: 4px 18px;
+        align-items: start;
+        padding: 18px 0;
+        border-top: 1px solid var(--line);
+      }
+      .steps li:last-child {
+        border-bottom: 1px solid var(--line);
+      }
+      .steps .n {
+        font-family: var(--num);
+        font-weight: 600;
+        font-size: 40px;
+        line-height: 1;
+        color: var(--blue);
+      }
+      .steps h3 {
+        font-size: 19px;
+      }
+      .steps p {
+        margin: 4px 0 0;
+      }
+      .who {
+        font-size: 15px;
+        font-weight: 700;
+        white-space: nowrap;
+        padding: 2px 10px;
+        border-radius: 3px;
+        margin-top: 3px;
+      }
+      .who.c {
+        color: var(--verm-deep);
+        background: var(--verm-wash);
+        border: 1px solid var(--verm);
+      }
+      .who.x {
+        color: var(--blue-deep);
+        background: var(--blue-wash);
+        border: 1px solid var(--blue);
+      }
+      .who.t {
+        color: var(--ink);
+        background: var(--band);
+        border: 1px solid var(--ink);
+      }
+      .date {
+        color: var(--verm-deep);
+        font-weight: 700;
+      }
+
+      /* 箱 */
+      .cols {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+      }
+      .box {
+        border: 2px solid var(--ink);
+        border-radius: 4px;
+        padding: 20px 22px;
+        background: var(--paper);
+      }
+      .box.x {
+        border-color: var(--blue);
+      }
+      .box.c {
+        border-color: var(--verm);
+      }
+      .box h3 {
+        font-size: 19px;
+        margin-bottom: 10px;
+      }
+      .ticks li {
+        position: relative;
+        padding: 5px 0 5px 26px;
+      }
+      .ticks li::before {
+        content: "";
+        position: absolute;
+        left: 2px;
+        top: 0.95em;
+        width: 12px;
+        height: 12px;
+        border: 2px solid var(--blue);
+        border-radius: 2px;
+      }
+      .box.c .ticks li::before {
+        border-color: var(--verm);
+      }
+      .ticks small {
+        display: block;
+        font-size: 15px;
+        color: var(--note);
+      }
+
+      /* 1回のサイクル */
+      .cycle {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 14px;
+      }
+      .cycle li {
+        background: var(--blue-wash);
+        border-top: 6px solid var(--blue);
+        padding: 16px 18px 18px;
+      }
+      .cycle li.now {
+        background: var(--ink);
+        border-top-color: var(--verm);
+        color: #fff;
+      }
+      .cycle li.now h3,
+      .cycle li.now b {
+        color: #fff;
+      }
+      .cycle .t {
+        font-size: 15px;
+        font-weight: 700;
+        color: var(--blue-deep);
+      }
+      .cycle li.now .t {
+        color: #fff;
+      }
+      .cycle h3 {
+        font-size: 19px;
+        margin: 2px 0 8px;
+      }
+      .cycle p {
+        margin: 0;
+        font-size: 16px;
+        line-height: 1.75;
+      }
+
+      /* 各回の業務 */
+      .ses {
+        display: grid;
+        grid-template-columns: 118px 1fr;
+        gap: 0 20px;
+        border-top: 2px solid var(--ink);
+        padding: 18px 0 6px;
+      }
+      .ses-no {
+        font-family: var(--display);
+        font-weight: 900;
+        color: var(--ink);
+        line-height: 1.3;
+      }
+      .ses-no .num {
+        font-size: 46px;
+        color: var(--blue);
+        line-height: 1;
+        margin-right: 2px;
+      }
+      .ses-no small {
+        display: block;
+        font-family: var(--body);
+        font-size: 15px;
+        font-weight: 500;
+        color: var(--note);
+        margin-top: 4px;
+      }
+      .job {
+        display: grid;
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.25fr) minmax(
+            0,
+            1fr
+          );
+        gap: 6px 22px;
+        padding: 0 0 14px;
+        margin-bottom: 14px;
+        border-bottom: 1px dashed var(--note);
+      }
+      .ses .job:last-child,
+      .jobs .job:last-child {
+        border-bottom: 0;
+        margin-bottom: 0;
+      }
+      .job h4 {
+        font-size: 18px;
+      }
+      .job p {
+        margin: 0;
+        display: grid;
+        grid-template-columns: 38px 1fr;
+        gap: 10px;
+        align-items: start;
+        font-size: 16.5px;
+        line-height: 1.7;
+      }
+      .tag {
+        font-size: 14px;
+        font-weight: 700;
+        line-height: 1;
+        text-align: center;
+        padding: 6px 0;
+        border-radius: 3px;
+        margin-top: 3px;
+      }
+      .tag.ai {
+        background: var(--blue);
+        color: #fff;
+      }
+      .tag.hu {
+        background: var(--paper);
+        color: var(--verm-deep);
+        border: 1.5px solid var(--verm);
+        padding: 4.5px 0;
+      }
+      .jobs {
+        border-top: 2px solid var(--ink);
+        padding-top: 18px;
+        counter-reset: j;
+      }
+      .jobs .job {
+        grid-template-columns: 40px minmax(0, 0.9fr) minmax(0, 1.25fr) minmax(
+            0,
+            1fr
+          );
+        counter-increment: j;
+      }
+      .jobs .job::before {
+        content: counter(j);
+        font-family: var(--num);
+        font-weight: 600;
+        font-size: 30px;
+        line-height: 1.1;
+        color: var(--blue-deep);
+      }
+      .review {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: 16px;
+        align-items: center;
+        margin-top: 26px;
+        padding: 16px 20px;
+        background: var(--verm-wash);
+        border-left: 6px solid var(--verm);
+      }
+      .review b.lab {
+        font-family: var(--display);
+        font-weight: 900;
+        color: var(--verm-deep);
+        white-space: nowrap;
+      }
+      .review p {
+        margin: 0;
+      }
+
+      /* 仕組みカード */
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+        gap: 16px;
+      }
+      .cards > div {
+        border: 1px solid var(--line);
+        border-top: 6px solid var(--ink);
+        padding: 16px 20px 18px;
+      }
+      .cards h3 {
+        font-size: 19px;
+        margin-bottom: 6px;
+      }
+      .cards p {
+        margin: 0;
+      }
+      .formula {
+        margin-top: 26px;
+        padding: 22px 24px;
+        background: var(--blue-wash);
+        border: 2px solid var(--blue);
+        border-radius: 4px;
+      }
+      .formula .eq {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 4px 14px;
+        font-family: var(--display);
+        font-weight: 900;
+        font-size: 19px;
+        color: var(--ink);
+      }
+      .formula .eq .num {
+        font-size: 40px;
+        color: var(--blue-deep);
+        line-height: 1.1;
+      }
+      .formula .eq .term {
+        display: inline-flex;
+        align-items: baseline;
+        gap: 5px;
+        white-space: nowrap;
+      }
+      h1,
+      h2,
+      h3 {
+        text-wrap: balance;
+      }
+      .formula .eq .op {
+        font-family: var(--num);
+        font-size: 28px;
+        color: var(--ink);
+      }
+      .formula p {
+        margin: 10px 0 0;
+        font-size: 16px;
+      }
+
+      /* 人が担う5つ */
+      .keep {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+        gap: 12px;
+      }
+      .keep li {
+        border: 2px solid var(--verm);
+        border-radius: 4px;
+        padding: 14px 16px;
+        font-weight: 700;
+        color: var(--ink);
+        line-height: 1.6;
+      }
+
+      /* 測り方 */
+      .measure {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      .measure th,
+      .measure td {
+        text-align: left;
+        vertical-align: top;
+        padding: 14px 16px 14px 0;
+        border-top: 1px solid var(--line);
+      }
+      .measure tr:last-child th,
+      .measure tr:last-child td {
+        border-bottom: 1px solid var(--line);
+      }
+      .measure th {
+        width: 30%;
+        font-family: var(--display);
+        color: var(--ink);
+        font-size: 18px;
+      }
+
+      /* 注記・署名 */
+      .notes {
+        margin-top: 72px;
+        padding: 36px 0;
+        background: var(--band);
+        border-top: 2px dashed var(--ink);
+      }
+      .notes h2 {
+        font-size: 24px;
+        margin-bottom: 12px;
+      }
+      .notes li {
+        position: relative;
+        padding: 4px 0 4px 18px;
+        font-size: 16px;
+        color: var(--text);
+      }
+      .notes li::before {
+        content: "";
+        position: absolute;
+        left: 2px;
+        top: 1.05em;
+        width: 6px;
+        height: 6px;
+        background: var(--ink);
+        border-radius: 50%;
+      }
+      .notes p {
+        margin: 14px 0 0;
+        font-size: 16px;
+      }
+      footer {
+        padding: 32px 0 48px;
+        border-top: 8px solid var(--blue);
+      }
+      footer .wrap {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px 40px;
+        justify-content: space-between;
+      }
+
+      @media (max-width: 820px) {
+        .cycle {
+          grid-template-columns: 1fr 1fr;
+        }
+        .job,
+        .jobs .job {
+          grid-template-columns: 1fr;
+        }
+        .jobs .job {
+          padding-left: 44px;
+          position: relative;
+        }
+        .jobs .job::before {
+          position: absolute;
+          left: 0;
+          top: -2px;
+        }
+      }
+      @media (max-width: 600px) {
+        .wrap {
+          padding: 0 16px;
+        }
+        .top {
+          padding-top: 32px;
+        }
+        .g {
+          column-gap: 2px;
+        }
+        .g-head span {
+          font-size: 17px;
+        }
+        .g-head .pre {
+          font-size: 13px;
+        }
+        .g-ticks span {
+          gap: 2px;
+          padding: 6px 0;
+        }
+        .g-ticks i,
+        .legend i {
+          width: 6px;
+          height: 6px;
+        }
+        .g-phase .g-label {
+          grid-column: 1 / -1 !important;
+        }
+        .g-review span {
+          font-size: 13px;
+          padding: 6px 6px;
+        }
+        .cycle {
+          grid-template-columns: 1fr;
+        }
+        .steps li {
+          grid-template-columns: 44px 1fr;
+        }
+        .steps .who {
+          grid-column: 2;
+          justify-self: start;
+        }
+        .ses {
+          grid-template-columns: 1fr;
+        }
+        .ses-no {
+          margin-bottom: 10px;
+        }
+        .ses-no small {
+          display: inline;
+          margin-left: 10px;
+        }
+        .review {
+          grid-template-columns: 1fr;
+          gap: 4px;
+        }
+        .measure th,
+        .measure td {
+          display: block;
+          width: 100%;
+          padding-right: 0;
+        }
+        .measure td {
+          border-top: 0;
+          padding-top: 0;
+        }
+        .measure tr:last-child th {
+          border-bottom: 0;
+        }
+        .sec {
+          padding-top: 52px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+      @media print {
+        .toc {
+          display: none;
+        }
+        .sec {
+          padding-top: 32px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap">
+        <div class="to">株式会社X-LABO　伊藤 裕之 様</div>
+        <h1><small>生成AI活用顧問</small>ご導入後の進め方</h1>
+        <p class="lede">
+          2026年11月26日のお打ち合わせを受けて、ご導入いただいた場合に、ご契約から12か月のあいだ「何を・どの順番で・誰が行うか」を1ページにまとめました。業務の棚卸しで仕分けた18業務を、月2回・各30分のレクチャーで、売上への効きが大きいものから順に形にしていきます。
+        </p>
+      </div>
+
+      <div class="chart" aria-label="12か月の工程表">
+        <div class="wrap">
+          <div class="chart-cap">
+            <h2>12か月の工程表</h2>
+            <div class="legend">
+              <span><i></i><i></i>月2回・各30分のレクチャー</span>
+              <span><i class="rv"></i>数字で振り返る回</span>
+            </div>
+          </div>
+
+          <div class="g g-head" aria-hidden="true">
+            <span class="pre">準備</span>
+            <span>1</span><span>2</span><span>3</span><span>4</span
+            ><span>5</span><span>6</span> <span>7</span><span>8</span
+            ><span>9</span><span>10</span><span>11</span><span>12</span>
+          </div>
+          <div class="g g-ticks" aria-hidden="true">
+            <span></span>
+            <span><i></i><i></i></span><span><i></i><i></i></span
+            ><span><i></i><i></i></span> <span><i></i><i></i></span
+            ><span><i></i><i></i></span><span><i></i><i></i></span>
+            <span><i></i><i></i></span><span><i></i><i></i></span
+            ><span><i></i><i></i></span> <span><i></i><i></i></span
+            ><span><i></i><i></i></span><span><i></i><i></i></span>
+          </div>
+
+          <div class="g g-phase p0">
+            <p class="g-label" style="grid-column: 1 / -1">
+              <b>準備</b>ご契約・有料プランのご用意・初期設定
+            </p>
+            <div class="g-bar" style="grid-column: 1 / 2"></div>
+          </div>
+          <div class="g g-phase p1">
+            <p class="g-label" style="grid-column: 2 / -1">
+              <b>1〜2か月目</b>すぐ自動化できる6業務を動かす
+            </p>
+            <div class="g-bar" style="grid-column: 2 / 4"></div>
+          </div>
+          <div class="g g-phase p2">
+            <p class="g-label" style="grid-column: 4 / -1">
+              <b>3〜6か月目</b>AIが作り、人が確認する7業務へ広げる
+            </p>
+            <div class="g-bar" style="grid-column: 4 / 8"></div>
+          </div>
+          <div class="g g-phase p3">
+            <p class="g-label" style="grid-column: 8 / -1">
+              <b>7〜12か月目</b>売上を伸ばす仕組みと定着
+            </p>
+            <div class="g-bar" style="grid-column: 8 / 14"></div>
+          </div>
+          <div class="g g-review">
+            <span style="grid-column: 1 / 4">振り返り①</span>
+            <span style="grid-column: 4 / 8">振り返り②</span>
+            <span style="grid-column: 8 / 14">振り返り③</span>
+          </div>
+
+          <p class="chart-note">
+            月数はご契約の開始月から数えています。12か月は年単位のご契約を前提に当社が置いた案で、開始月と初回の日程は、ご回答をいただいてから調整します。
+          </p>
+        </div>
+      </div>
+
+      <nav class="toc" aria-label="このページの内容">
+        <div class="wrap">
+          <ul>
+            <li><a href="#prep">ご契約から初回まで</a></li>
+            <li><a href="#cycle">月2回・30分の使い方</a></li>
+            <li><a href="#p1">1〜2か月目</a></li>
+            <li><a href="#p2">3〜6か月目</a></li>
+            <li><a href="#p3">7〜12か月目</a></li>
+            <li><a href="#keep">人が担い続ける仕事</a></li>
+            <li><a href="#measure">成果の測り方</a></li>
+            <li><a href="#roles">役割分担</a></li>
+            <li><a href="#next">これからの予定</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="sec" id="prep">
+        <div class="wrap">
+          <span class="when b0">準備</span>
+          <h2>ご契約から、初回レクチャーまで</h2>
+          <p class="intro">
+            ご回答をいただいてから初回までは、5つの段階で進みます。伊藤様にお願いするのは、ご回答と、有料プランのご用意の2つです。
+          </p>
+          <ol class="steps">
+            <li>
+              <div class="n">1</div>
+              <div>
+                <h3>ご回答 <span class="date">11月27日（金）まで</span></h3>
+                <p>
+                  ご導入の可否、プラン（ご本人向け／メンバーの皆様向け）、お支払い方法（一括／分割）をお知らせください。
+                </p>
+              </div>
+              <span class="who c">伊藤様</span>
+            </li>
+            <li>
+              <div class="n">2</div>
+              <div>
+                <h3>ご契約と請求書のご案内</h3>
+                <p>
+                  当社からご契約と請求書についてご案内し、あわせて初期設定の日程を調整します。
+                </p>
+              </div>
+              <span class="who x">コミクス</span>
+            </li>
+            <li>
+              <div class="n">3</div>
+              <div>
+                <h3>有料プランのご用意</h3>
+                <p>
+                  Claude Code または Codex
+                  の有料プランを、使える状態にしておいていただきます。どちらにするか迷われる場合は、Messengerでご相談ください。
+                </p>
+              </div>
+              <span class="who c">伊藤様</span>
+            </li>
+            <li>
+              <div class="n">4</div>
+              <div>
+                <h3>初期設定</h3>
+                <p>
+                  CIOの橋本
+                  剛が、伊藤様とご一緒に設定します。伊藤様がご自身で使えるようになるまで、マンツーマンで伴走します。
+                </p>
+              </div>
+              <span class="who t">ご一緒に</span>
+            </li>
+            <li>
+              <div class="n">5</div>
+              <div>
+                <h3>初回レクチャー</h3>
+                <p>
+                  最初に扱う業務を決め、実際の業務を題材に、その場で動かします。ここから月2回・各30分の定例が始まります。
+                </p>
+              </div>
+              <span class="who t">ご一緒に</span>
+            </li>
+          </ol>
+
+          <h3 class="sub">初回までにそろえるもの</h3>
+          <div class="cols">
+            <div class="box c">
+              <h3>伊藤様にご用意いただくもの</h3>
+              <ul class="ticks">
+                <li>Claude Code または Codex の有料プラン</li>
+                <li>ふだんの業務でお使いのPC</li>
+                <li>
+                  最初に試したい業務の実例
+                  <small
+                    >最近のお問い合わせ、商談の録音など。手元にあるもので構いません。</small
+                  >
+                </li>
+                <li>
+                  過去の受注履歴と、協力工場ごとの単価実績
+                  <small
+                    >リピート発注のご案内と見積で使います。そろっている範囲から始めます。</small
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="box x">
+              <h3>当社が用意するもの</h3>
+              <ul class="ticks">
+                <li>
+                  伊藤様の業務に合わせた「型」<small
+                    >約1,000種類の中から、その回に合うものを選びます。</small
+                  >
+                </li>
+                <li>
+                  入力してよい情報の3区分表と、社内の利用ルール（1枚）のひな形
+                </li>
+                <li>
+                  18業務の仕分け表<small
+                    >お打ち合わせでご確認いただいた棚卸しの結果です。</small
+                  >
+                </li>
+                <li>
+                  実施内容の記録<small
+                    >Google
+                    Drive／Notionで、あとから振り返れる形に整理します。</small
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec" id="cycle">
+        <div class="wrap">
+          <span class="when">毎月</span>
+          <h2>月2回・各30分の使い方</h2>
+          <p class="intro">
+            30分は、説明を聞く時間ではなく、伊藤様の実際の業務を1つ動かす時間として使います。1回ごとに次の流れをくり返します。
+          </p>
+          <ol class="cycle">
+            <li>
+              <div class="t">レクチャーの前</div>
+              <h3>やりたいことをうかがう</h3>
+              <p>
+                次の回で扱いたい業務を事前にうかがい、当社が合う型を選んでおきます。
+              </p>
+            </li>
+            <li class="now">
+              <div class="t">当日の30分</div>
+              <h3>その場で動かす</h3>
+              <p>
+                型をお渡しし、実際の業務を題材に動かします。前回の分で使いにくかった点も、ここで直します。
+              </p>
+            </li>
+            <li>
+              <div class="t">レクチャーの後</div>
+              <h3>記録を残す</h3>
+              <p>
+                実施した内容を、Google
+                Drive／Notionで振り返れるように整理してお渡しします。
+              </p>
+            </li>
+            <li>
+              <div class="t">次の回まで</div>
+              <h3>実務で使う</h3>
+              <p>
+                ふだんの業務でお使いください。途中のご質問は、Messengerで随時お受けします。
+              </p>
+            </li>
+          </ol>
+
+          <h3 class="sub">定例のほかに、ご利用いただけるもの</h3>
+          <div class="cards">
+            <div>
+              <h3>毎月の最新トピックス</h3>
+              <p>生成AIの新しい動きを、毎月約70ページにまとめて共有します。</p>
+            </div>
+            <div>
+              <h3>モジュールのご提供</h3>
+              <p>
+                note自動化・PR
+                TIMES自動化・LLMO・ダッシュボード構築などを、伊藤様のPCでも使えるようにします。
+              </p>
+            </div>
+            <div>
+              <h3>AI経営者クラブの経営者会</h3>
+              <p>月10回の開催のうち、原則として月2回までご参加いただけます。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec" id="p1">
+        <div class="wrap">
+          <span class="when b1">1〜2か月目</span>
+          <h2>すぐ自動化できる6業務を動かす</h2>
+          <p class="intro">
+            最初の2か月・4回のレクチャーで、棚卸しで「すぐ自動化できる」と仕分けた6業務の自動化を目指します。売上への効きが大きい順を基本に、データの準備が要るものは、準備と並行して進めます。
+          </p>
+
+          <div class="ses">
+            <div class="ses-no">初期設定<small>初回の前</small></div>
+            <div class="ses-items">
+              <div class="job">
+                <h4>安全に使うための土台</h4>
+                <p>
+                  <span class="tag ai">AI</span
+                  ><span
+                    >入力してよい情報の3区分表と、社内の利用ルール（1枚）の下書きを用意</span
+                  >
+                </p>
+                <p>
+                  <span class="tag hu">人</span
+                  ><span>内容を決め、AIが作ったものの確認者を決める</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ses">
+            <div class="ses-no">
+              <span class="num">1</span>回目<small>1か月目</small>
+            </div>
+            <div class="ses-items">
+              <div class="job">
+                <h4>問い合わせの一次対応</h4>
+                <p>
+                  <span class="tag ai">AI</span
+                  ><span>内容を分類し、一次返答とヒアリングシートを用意</span>
+                </p>
+                <p>
+                  <span class="tag hu">人</span
+                  ><span>お受けするかどうかを判断</span>
+                </p>
+              </div>
+              <div class="job">
+                <h4>商談の議事録・仕様の整理</h4>
+                <p>
+                  <span class="tag ai">AI</span
+                  ><span>商談の録音から、議事録と仕様確認シートを作成</span>
+                </p>
+                <p><span class="tag hu">人</span><span>確認・修正</span></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ses">
+            <div class="ses-no">
+              <span class="num">2</span>回目<small>1か月目</small>
+            </div>
+            <div class="ses-items">
+              <div class="job">
+                <h4>リピート発注のご案内</h4>
+                <p>
+                  <span class="tag ai">AI</span
+                  ><span
+                    >受注履歴から再発注の時期を見立て、お客様ごとの案内文を作成</span
+                  >
+                </p>
+                <p>
+                  <span class="tag hu">人</span><span>送る先と内容を確認</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ses">
+            <div class="ses-no">
+              <span class="num">3</span>回目<small>2か月目</small>
+            </div>
+            <div class="ses-items">
+              <div class="job">
+                <h4>納期・進行の管理と連絡</h4>
+                <p>
+                  <span class="tag ai">AI</span
+                  ><span
+                    >納期の回答を進捗表へ反映し、お客様への連絡文まで用意</span
+                  >
+                </p>
+                <p>
+                  <span class="tag hu">人</span
+                  ><span>遅れが出たときの調整・交渉</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ses">
+            <div class="ses-no">
+              <span class="num">4</span>回目<small>2か月目</small>
+            </div>
+            <div class="ses-items">
+              <div class="job">
+                <h4>請求と、入金の確認</h4>
+                <p>
+                  <span class="tag ai">AI</span
+                  ><span
+                    >納品データから請求書を作成。入金明細と照合し、未入金だけを一覧にする</span
+                  >
+                </p>
+                <p>
+                  <span class="tag hu">人</span
+                  ><span>確認と、未入金先への対応</span>
+                </p>
+              </div>
+              <div class="job">
+                <h4>発注書・仕様書の転記</h4>
+                <p>
+                  <span class="tag ai">AI</span
+                  ><span>確定した仕様から、工場ごとの発注書を作成</span>
+                </p>
+                <p><span class="tag hu">人</span><span>発注先を決める</span></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="review">
+            <b class="lab">振り返り①</b>
+            <p>
+              2か月目の終わりに、始める前に測った時間・件数と比べます。うまく回っていない業務は、ここで直してから次へ進みます。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec" id="p2">
+        <div class="wrap">
+          <span class="when b2">3〜6か月目</span>
+          <h2>AIが作り、人が確認する7業務へ広げる</h2>
+          <p class="intro">
+            3か月目からの8回で、提案と見積を中心に、AIが下書きを作り、伊藤様と社員の皆様が仕上げる業務へ広げます。売上への効きが大きいものから並べています。
+          </p>
+          <div class="jobs">
+            <div class="job">
+              <h4>企画提案書の作成</h4>
+              <p>
+                <span class="tag ai">AI</span
+                ><span>お客様のブランドと競合を調べ、提案の構成案を作成</span>
+              </p>
+              <p>
+                <span class="tag hu">人</span
+                ><span>課題の見立てと、付加価値の提案を仕上げる</span>
+              </p>
+            </div>
+            <div class="job">
+              <h4>見積書の作成</h4>
+              <p>
+                <span class="tag ai">AI</span
+                ><span>過去の単価実績と、工場の見積原価から下書き</span>
+              </p>
+              <p>
+                <span class="tag hu">人</span
+                ><span>利益率と提示金額を確認し、提出</span>
+              </p>
+            </div>
+            <div class="job">
+              <h4>代替素材の調査・提案</h4>
+              <p>
+                <span class="tag ai">AI</span
+                ><span>素材と原材料の動きを定点で調べ、比較表を作成</span>
+              </p>
+              <p>
+                <span class="tag hu">人</span
+                ><span>お客様ごとの切り替え提案を判断</span>
+              </p>
+            </div>
+            <div class="job">
+              <h4>基礎知識・FAQ記事の制作</h4>
+              <p>
+                <span class="tag ai">AI</span
+                ><span>検索されている言葉を調べ、記事の構成と下書きを作成</span>
+              </p>
+              <p>
+                <span class="tag hu">人</span
+                ><span>自社の事例と知見で仕上げ、公開を判断</span>
+              </p>
+            </div>
+            <div class="job">
+              <h4>デザインのラフ案</h4>
+              <p>
+                <span class="tag ai">AI</span><span>ラフを複数案つくる</span>
+              </p>
+              <p>
+                <span class="tag hu">人</span
+                ><span>採用する案を選び、指示を出す</span>
+              </p>
+            </div>
+            <div class="job">
+              <h4>協力工場の選定・相見積</h4>
+              <p>
+                <span class="tag ai">AI</span
+                ><span>工場ごとの単価実績を表に整え、候補を挙げる</span>
+              </p>
+              <p><span class="tag hu">人</span><span>発注先を決める</span></p>
+            </div>
+            <div class="job">
+              <h4>入稿データの確認</h4>
+              <p>
+                <span class="tag ai">AI</span
+                ><span>原稿と版下の違いを照合し、一次確認を行う</span>
+              </p>
+              <p><span class="tag hu">人</span><span>最終の校了を判断</span></p>
+            </div>
+          </div>
+
+          <div class="review">
+            <b class="lab">振り返り②</b>
+            <p>
+              6か月目の終わりに、提案の本数と、事務にかかる時間の変化を確かめます。後半に力を入れる仕組みを、ここで決めます。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec" id="p3">
+        <div class="wrap">
+          <span class="when">7〜12か月目</span>
+          <h2>売上を伸ばす仕組みと、定着</h2>
+          <p class="intro">
+            後半の12回は、空いた時間を売上に変える仕組みづくりと、伊藤様お一人のやり方を会社のやり方にする定着にあてます。扱う順番は、振り返り②の結果を見て決めます。
+          </p>
+          <div class="cards">
+            <div>
+              <h3>発信の半自動化</h3>
+              <p>
+                note・X・PR TIMES
+                などの発信を、少ない手間で続けられる形にします。AI検索で見つけてもらうための対策（LLMO）も扱います。
+              </p>
+            </div>
+            <div>
+              <h3>毎朝1画面の業務ダッシュボード</h3>
+              <p>
+                メール・タスク・定型の連絡文を、毎朝1つの画面で確認できるようにします。
+              </p>
+            </div>
+            <div>
+              <h3>AI社員の型化</h3>
+              <p>
+                できあがった手順を、受付・見積・発注／進行・経理・企画調査・営業アシスタントの担当ごとに整理します。
+              </p>
+            </div>
+            <div>
+              <h3>社員の皆様への引き渡し</h3>
+              <p>
+                伊藤様が使っている型を、社員の皆様や、新しく入社される方が学べる形にまとめます。
+              </p>
+            </div>
+            <div>
+              <h3>効果の数値測定</h3>
+              <p>
+                始める前に測った数字と比べ、次の1年に何をするかを決める材料にします。
+              </p>
+            </div>
+          </div>
+
+          <div class="formula">
+            <div class="eq">
+              <span class="term">売上<span class="num">3</span>倍</span>
+              <span class="op">=</span>
+              <span class="term">提案数<span class="num">1.6</span>倍</span>
+              <span class="op">×</span>
+              <span class="term">受注率<span class="num">1.25</span>倍</span>
+              <span class="op">×</span>
+              <span class="term"
+                >1社あたり単価<span class="num">1.5</span>倍</span
+              >
+            </div>
+            <p>
+              お打ち合わせでお示しした、目標を数字で考えるための式です。後半の仕組みは、この3つの数字のどれを動かすためのものかを決めてから着手します。
+            </p>
+          </div>
+
+          <div class="review">
+            <b class="lab">振り返り③</b>
+            <p>
+              12か月目に、1年分の数字を確かめ、次の1年の進め方をご相談します。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec" id="keep">
+        <div class="wrap">
+          <span class="when">12か月を通して</span>
+          <h2>人が担い続ける5つの仕事</h2>
+          <p class="intro">
+            18業務のうち次の5つは、AIに渡さず、人が担い続ける前提で設計します。AIに任せて空いた時間は、この5つと、対面での営業活動にあてていただきます。
+          </p>
+          <ul class="keep">
+            <li>重要なお客様との商談と、条件の交渉</li>
+            <li>協力工場との関係づくりと交渉</li>
+            <li>受注の方針と、価格の判断</li>
+            <li>品質に関わる最終の対応</li>
+            <li>採用の最終面接と、評価</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="sec" id="measure">
+        <div class="wrap">
+          <span class="when">12か月を通して</span>
+          <h2>成果の測り方</h2>
+          <p class="intro">
+            効果を感覚ではなく数字で確かめるために、始める前に次の3つを測っておきます。測り方は、初期設定のときにご一緒に決めます。
+          </p>
+          <table class="measure">
+            <tbody>
+              <tr>
+                <th>事務にかかる時間</th>
+                <td>
+                  問い合わせ対応・見積・発注・進行・請求のそれぞれに、いま何時間かかっているか。お打ち合わせでは、人の手元に残る作業時間を「約5分の1」と見立てました。
+                </td>
+              </tr>
+              <tr>
+                <th>件数</th>
+                <td>
+                  1か月あたりの問い合わせ、見積、提案の本数。提案の本数は、売上の式の1つ目の数字になります。
+                </td>
+              </tr>
+              <tr>
+                <th>受注率と、1社あたりの取引額</th>
+                <td>
+                  売上の式の2つ目と3つ目の数字です。振り返り②と③で、始める前の数字と比べます。
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="sec" id="roles">
+        <div class="wrap">
+          <span class="when">12か月を通して</span>
+          <h2>役割分担</h2>
+          <p class="intro">
+            伊藤様ご自身が使えるようになることが、定着と成果のいちばんの近道です。当社は、そのための準備と伴走を担います。
+          </p>
+          <div class="cols">
+            <div class="box c">
+              <h3>伊藤様にお願いすること</h3>
+              <ul class="ticks">
+                <li>扱う業務の優先順位を決める</li>
+                <li>レクチャーの前に、やりたいことをお知らせいただく</li>
+                <li>次の回までに、ふだんの業務で使ってみる</li>
+                <li>AIが作ったものを確認し、最終の判断をする</li>
+              </ul>
+            </div>
+            <div class="box x">
+              <h3>当社が行うこと</h3>
+              <ul class="ticks">
+                <li>初期設定と、使えるようになるまでの伴走</li>
+                <li>その回に合う型の選定とご提供</li>
+                <li>実施内容の記録の整理（Google Drive／Notion）</li>
+                <li>Messengerでのご質問への回答</li>
+                <li>毎月の最新トピックスの共有</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec" id="next">
+        <div class="wrap">
+          <span class="when b0">これから</span>
+          <h2>これからの予定と、まだ決まっていないこと</h2>
+          <p class="intro">直近で決まっているのは、次の1点です。</p>
+          <ol class="steps">
+            <li>
+              <div class="n">→</div>
+              <div>
+                <h3><span class="date">11月27日（金）</span> ご回答</h3>
+                <p>
+                  ご導入の可否、プラン、お支払い方法をお知らせください。追加のご質問は、Messengerでいつでもお受けします。
+                </p>
+              </div>
+              <span class="who c">伊藤様</span>
+            </li>
+          </ol>
+
+          <h3 class="sub">ご回答のあとに決めること</h3>
+          <div class="cols">
+            <div class="box">
+              <h3>日程</h3>
+              <ul class="ticks">
+                <li>ご契約の開始月と期間</li>
+                <li>初期設定の日時</li>
+                <li>初回レクチャーの日時と、月2回の定例の曜日・時間</li>
+              </ul>
+            </div>
+            <div class="box">
+              <h3>進め方</h3>
+              <ul class="ticks">
+                <li>
+                  最初に扱う業務<small
+                    >このページの順番は当社の案です。初回で組み直します。</small
+                  >
+                </li>
+                <li>
+                  メンバーの皆様向けプランの場合の、受講される方と進め方<small
+                    >ご回答をうかがってから個別に設計します。</small
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="notes">
+      <div class="wrap">
+        <h2>注記</h2>
+        <ul>
+          <li>
+            本ページは、2026年11月26日のお打ち合わせ、2026年11月18日にご回答いただいた事前アンケート、当日ご確認いただいた業務の棚卸し（18業務）にもとづいて作成しました。
+          </li>
+          <li>
+            各期の期間、各回で扱う業務とその順番は、当社が置いた案です。実際の業務の量と、お使いのツールをうかがったうえで、初回レクチャーで組み直します。
+          </li>
+          <li>
+            「約5分の1」と「売上3倍」の式は、目標を数字で考えるために当社が置いた仮定の計算です。貴社の実績にもとづく予測ではなく、成果を保証するものではありません。
+          </li>
+          <li>
+            ツールの契約や設定に関する事項は、各サービスの最新の公式情報を優先してください。
+          </li>
+        </ul>
+        <p>本ページは検索エンジンに登録されない設定で公開しています。</p>
+      </div>
+    </div>
+
+    <footer>
+      <div class="wrap">
+        <div>
+          <b>鈴木章裕</b><br />
+          株式会社コミクス 代表取締役
+        </div>
+        <div>
+          Web：<a href="https://www.comix.co.jp/">https://www.comix.co.jp/</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
